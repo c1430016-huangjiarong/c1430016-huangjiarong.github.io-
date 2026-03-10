@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head> 
+<meta charset="UTF-8">
+<title>交通標誌圖卡桌遊V2</title>
+
+<style>
+
+@page {
+    size: A4;
+    margin: 0;
+}
+
+body {
+    margin: 0;
+    background: #eee;
+    font-family: "Microsoft JhengHei", sans-serif;
+}
+
+.page {
+    width: 210mm;
+    height: 297mm;
+    background: white;
+    margin: 20px auto;
+    padding: 10mm;
+    box-sizing: border-box;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto repeat(3, 1fr);
+    gap: 2mm;
+}
+
+/* 標題區 */
+.header{
+    grid-column:1 / span 3;
+    text-align:center;
+    margin-bottom:4mm;
+}
+
+.title{
+    font-size:22pt;
+    font-weight:bold;
+}
+
+.rule{
+    font-size:12pt;
+    margin-top:4px;
+}
+
+/* 卡牌 */
+.card {
+    border: 1px dashed #999;
+    border-radius: 8px;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: hidden;
+    position: relative;
+    background: white;
+}
+
+/* 圖片 */
+.card-img {
+    flex: 7;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* 文字 */
+.card-text {
+    flex: 3;
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+
+    padding: 8px 6px 10px 6px;
+
+    text-align: center;
+    font-weight: bold;
+    font-size: 14pt;
+    color: #333;
+
+    line-height: 1.2;
+}
+
+@media print {
+
+body {
+    background: none;
+}
+
+.page {
+    margin: 0;
+}
+
+* {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="page">
+
+<!-- 標題 -->
+<div class="header">
+<div class="title">交通標誌圖卡桌遊V2 (交通小判官)</div>
+<div class="rule">
+玩法：莊家發牌，玩家拿出 O 或 X 判斷。答對得1分；若能說出正確交通標誌名稱或意思，得2分。
+</div>
+</div>
+
+
+<div class="card">
+<img src="images/s1.png" class="card-img">
+<div class="card-text">題目 1：禁止車輛進入</div>
+</div>
+
+<div class="card">
+<img src="images/s2.png" class="card-img">
+<div class="card-text">題目 2：限速5公里</div>
+</div>
+
+<div class="card">
+<img src="images/s3.png" class="card-img">
+<div class="card-text">題目 3：汽車專用道</div>
+</div>
+
+<div class="card">
+<img src="images/s4.png" class="card-img">
+<div class="card-text">題目 4：禁止停車</div>
+</div>
+
+<div class="card">
+<img src="images/s5.png" class="card-img">
+<div class="card-text">題目 5：警告!險降坡</div>
+</div>
+
+<div class="card">
+<img src="images/s6.png" class="card-img">
+<div class="card-text">題目 6：危險!有電</div>
+</div>
+
+<div class="card">
+<img src="images/s7.png" class="card-img">
+<div class="card-text">題目 7：遵行方向</div>
+</div>
+
+<div class="card">
+<img src="images/s8.png" class="card-img">
+<div class="card-text">題目 8：不要停車</div>
+</div>
+
+<div class="card">
+<img src="images/s9.png" class="card-img">
+<div class="card-text">題目 9：單行道</div>
+</div>
+
+</div>
+
+</body>
+</html>
